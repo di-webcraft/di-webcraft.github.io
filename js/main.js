@@ -1,4 +1,4 @@
-import { initProjects } from './components/projects.js';
+import { initProjects } from './components/projects.js?v=inline-catalog';
 import { initMotion } from './components/motion.js';
 import { initContact } from './components/contact.js';
 import { initScrollTop } from './components/scroll-top.js';

@@ -139,18 +139,11 @@ export function initProjects() {
 	const dialog = document.querySelector('[data-project-dialog]');
 	const demoLink = dialog.querySelector('[data-dialog-demo]');
 	const contactLink = dialog.querySelector('[data-dialog-contact]');
+	const projects = JSON.parse(document.querySelector('[data-project-catalog]').textContent);
 	let opener;
-	let projects;
-	async function loadProjects() {
-		if (projects) return projects;
-		const response = await fetch(new URL('projects.json', document.baseURI));
-		if (!response.ok) throw new Error('Project data unavailable');
-		projects = await response.json();
-		return projects;
-	}
-	document.querySelectorAll('[data-project]').forEach(button => button.addEventListener('click', async () => {
+	document.querySelectorAll('[data-project]').forEach(button => button.addEventListener('click', () => {
 		try {
-			const project = (await loadProjects()).find(p => p.id === button.dataset.project);
+			const project = projects.find(p => p.id === button.dataset.project);
 			if (!project) return;
 			opener = button;
 			const showDemo = typeof project.demoUrl === 'string' && /^https:\/\//.test(project.demoUrl);
