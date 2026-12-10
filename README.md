@@ -1,4 +1,4 @@
-# DI Webcraft
+# `<di-webcraft/>`
 
 Front-end development portfolio featuring client work and personal projects, including responsive landing pages, business websites, and interactive web presentations.
 
