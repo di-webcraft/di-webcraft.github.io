@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.4" fill="#e8eaed" />
+    </pattern>
+    <filter id="soft-edge" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="54" />
+    </filter>
+    <mask id="wave-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="800" height="1000">
+      <rect width="800" height="1000" fill="#000" />
+      <path d="M 840 30 C 610 120, 600 265, 790 365 S 760 575, 520 675 S 230 835, -30 970"
+        fill="none" stroke="#fff" stroke-width="250" stroke-linecap="round" filter="url(#soft-edge)" />
+    </mask>
+  </defs>
+  <rect width="800" height="1000" fill="url(#dot-grid)" mask="url(#wave-mask)" />
+</svg>

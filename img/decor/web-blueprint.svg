@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" fill="none">
+<g stroke="#91A8D5" stroke-width="1">
+<path opacity=".55" stroke-dasharray="3 7" d="M60 28v364M460 28v364M28 72h464M28 344h464M260 28v364"/>
+<rect x="60" y="72" width="400" height="272" rx="2"/>
+<path d="M60 104h400"/><path stroke-width="2" d="M76 88h3m9 0h3m9 0h3"/>
+<rect x="80" y="124" width="360" height="52"/>
+<rect x="80" y="192" width="104" height="128"/>
+<rect x="200" y="192" width="240" height="52"/>
+<rect x="200" y="260" width="112" height="60"/>
+<rect x="328" y="260" width="112" height="60"/>
+<g opacity=".65"><path d="M60 50h400M60 43v14m400-14v14M40 72v272M33 72h14m-14 272h14M80 360h104m-104-6v12m104-12v12"/>
+<path d="m64 46-8 8m400-8 8 8M36 76l8-8m-8 272 8 8"/></g>
+<path opacity=".6" d="M70 20H50v20m400-20h20v20M50 376v20h20m380 0h20v-20"/>
+<path d="m102 143-10 7 10 7m28-14 10 7-10 7m-11-18-6 26"/>
+<path opacity=".55" d="M97 210h70m-70 12h46m-46 12h58M216 208h112m-112 12h78"/>
+<path d="M468 210h24v-48h-24"/>
+</g>
+</svg>
