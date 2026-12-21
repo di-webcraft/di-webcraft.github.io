@@ -37,6 +37,7 @@ function showSubmissionNotice() {
 
 window.addEventListener('submit', event => {
 	event.preventDefault();
+	if (event.target.matches('form[data-demo-local-search]')) return;
 	event.stopImmediatePropagation();
 	showSubmissionNotice();
 }, true);
